@@ -1,0 +1,90 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+}
+body {
+  padding-top: 100px;
+}
+.arena {
+  background-image: url(../fotoebi/arena.png);
+  width: 1665px;
+  height: 900px;
+  margin: auto;
+  position: relative;
+}
+.blue1-img {
+  z-index: 2;
+  display: inline-block;
+
+  width: 270px;
+  object-fit: contain;
+  position: absolute;
+  right: -20px;
+  bottom: 46%;
+  animation-name: blue-knight-run;
+  animation-iteration-count: infinite;
+  animation-delay: 2s;
+  animation-duration: 8s;
+}
+
+.red-img {
+  z-index: 2;
+  display: inline-block;
+
+  width: 270px;
+  object-fit: contain;
+  position: absolute;
+  left: 30px;
+  top: 31%;
+  animation-name: red-knight-run;
+  animation-delay: 2s;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes red-knight-run {
+  0% {
+    transform: translateX(0px) scaleX(1);
+  }
+  30% {
+    transform: translateX(700px) scaleX(1);
+  }
+  50% {
+    transform: translateX(700px) scaleX(-1);
+  }
+  80% {
+    transform: translateX(0px) scaleX(-1);
+  }
+  90% {
+    transform: translateX(0px) scaleX(1);
+  }
+  100% {
+    transform: translateX(0px) scaleX(1);
+  }
+
+}
+@keyframes blue-knight-run {
+  0% {
+    transform: translateX(0px) scaleX(1);
+  }
+  30% {
+    transform: translateX(-650px) scaleX(1);
+  }
+  50% {
+    transform: translateX(-650px) scaleX(-1);
+  }
+  80% {
+    transform: translateX(0px) scaleX(-1);
+  }
+  90%{
+   transform: translateX(0px); scalex(1);
+  }
+  100% {
+    transform: translateX(0px) scaleX(1);
+  }
+}
+
